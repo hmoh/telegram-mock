@@ -1,0 +1,6 @@
+{
+  "name": "TelegramLens - MCA/FEP Flat 전문 분석기",
+  "description": "미리 정의한 메시지 모델(공통부·개별부·반복부)을 기준으로 Flat 전문을 EUC-KR 및 UTF-8 바이트 단위로 정밀 파싱하고 시각화하는 개발자 워크벤치",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
